@@ -115,7 +115,7 @@ df_vendas_limpo['Mês_Venda'] = df_vendas_limpo['Data_Venda'].dt.month
 print(df_vendas_limpo.head())
 
 # Agrupar por mês
-vendas_por_mes = df_vendas_limpo.groupby("Mês_Venda")['Total_Vendido'].sum().reset_index()
+vendas_por_mes = df_vendas_limpo.groupby("Mês_Venda")['Total_endido'].sum().reset_index()
 print(vendas_por_mes)
 print()
 
